@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1TD9P5E59C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-1TD9P5E59C');
+</script>
+  <meta name="google-site-verification" content="-UMsBL3PII88c2cW_ecmQcB9rLsHKC-Cs7m1mtME0Lw" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Hashtag Generator for YouTube, Instagram & Facebook | Free & Fast</title>
+    <meta name="description" content="Generate hundreds of relevant, trending hashtags for YouTube, Instagram, and Facebook in seconds with our free AI-powered hashtag generator. Boost your social media reach instantly.">
+    <meta name="keywords" content="hashtag generator, ai hashtag generator, youtube hashtags, instagram hashtags, facebook hashtags, social media tools, free hashtag generator">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "AI Hashtag Generator",
+      "description": "A free tool that uses AI to generate relevant and trending hashtags for social media platforms like YouTube, Instagram, and Facebook.",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0"
+      }
+    }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hashtag {
+            transition: all 0.2s ease-in-out;
+        }
+        .hashtag:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+        .copy-icon {
+            opacity: 0;
+            transition: opacity 0.2s ease-in-out;
+        }
+        .hashtag:hover .copy-icon {
+            opacity: 1;
+        }
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #a8a8a8;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #888;
+        }
+
+        /* Fade-in animation for results */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in {
+            animation: fadeIn 0.5s ease-in-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-gray-50 to-blue-100 text-gray-800 min-h-screen">
+
+    <main class="container mx-auto px-4 py-8 md:py-16">
+        <!-- Header Section -->
+        <header class="text-center mb-10 md:mb-16">
+            <h1 class="text-5xl md:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-800">
+                AI Hashtag Generator
+            </h1>
+            <p class="text-gray-600 mt-4 text-lg max-w-2xl mx-auto">Instantly generate powerful, trending hashtags for your social media posts and boost your reach.</p>
+        </header>
+          <script type="text/javascript">
+	atOptions = {
+		'key' : '9e5790b60f6397a34dcebb05b1210835',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/9e5790b60f6397a34dcebb05b1210835/invoke.js"></script>
+<centre>
+        <!-- Input Section -->
+        <section id="generator-tool" class="max-w-2xl mx-auto bg-white/60 backdrop-blur-sm p-6 rounded-2xl shadow-lg border border-gray-200">
+            <div class="flex flex-col sm:flex-row gap-4">
+                <input type="text" id="keyword-input" placeholder="Enter a keyword (e.g., 'travel blogging')" class="flex-grow w-full px-5 py-3 text-lg bg-white border-2 border-gray-200 rounded-xl focus:outline-none focus:ring-4 focus:ring-blue-300 focus:border-blue-500 transition duration-300">
+                <button id="generate-btn" class="w-full sm:w-auto bg-gradient-to-r from-blue-600 to-indigo-700 text-white font-bold px-8 py-3 rounded-xl hover:shadow-xl focus:outline-none focus:ring-4 focus:ring-blue-300 transition-all duration-300 transform hover:scale-105 disabled:bg-gray-400 disabled:cursor-not-allowed disabled:scale-100 disabled:shadow-none">
+                    <span id="btn-text">Generate</span>
+                    <svg id="loading-spinner" class="animate-spin h-6 w-6 text-white hidden mx-auto" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- Error Message Display -->
+        <div id="error-message" class="max-w-2xl mx-auto mt-4 text-center text-red-600 font-medium hidden"></div>
+        
+        <!-- Results Section -->
+        <section id="results-section" class="mt-10 md:mt-16 grid grid-cols-1 md:grid-cols-3 gap-8 hidden" aria-live="polite">
+            <!-- YouTube Hashtags -->
+            <div id="youtube-hashtags-container" class="bg-white/70 backdrop-blur-sm p-6 rounded-2xl shadow-lg border border-gray-200">
+                <h2 class="text-2xl font-bold mb-5 flex items-center text-gray-800">
+                    <svg class="w-8 h-8 mr-3 text-red-600" fill="currentColor" viewBox="0 0 24 24"><path d="M21.582,6.186c-0.23-0.86-0.908-1.538-1.768-1.768C18.254,4,12,4,12,4S5.746,4,4.186,4.418 c-0.86,0.23-1.538,0.908-1.768,1.768C2,7.746,2,12,2,12s0,4.254,0.418,5.814c0.23,0.86,0.908,1.538,1.768,1.768 C5.746,20,12,20,12,20s6.254,0,7.814-0.418c0.861-0.23,1.538-0.908,1.768-1.768C22,16.254,22,12,22,12S22,7.746,21.582,6.186z M10,15.464V8.536L16,12L10,15.464z"/></svg>
+                    YouTube
+                </h2>
+                <div id="youtube-hashtags" class="flex flex-wrap gap-2 min-h-[150px]"></div>
+                <button onclick="copyAll('youtube-hashtags')" class="mt-6 w-full bg-red-100 text-red-800 font-semibold px-4 py-2.5 rounded-lg hover:bg-red-200 transition-all duration-300 transform hover:scale-105">Copy All</button>
+            </div>
+
+            <!-- Instagram Hashtags -->
+            <div id="instagram-hashtags-container" class="bg-white/70 backdrop-blur-sm p-6 rounded-2xl shadow-lg border border-gray-200">
+                 <h2 class="text-2xl font-bold mb-5 flex items-center text-gray-800">
+                    <svg class="w-8 h-8 mr-3" fill="none" stroke="url(#g)" stroke-width="2" viewBox="0 0 24 24"><defs><radialGradient id="g" r="115%" cx="30%" cy="107%"><stop stop-color="#fdf497" offset="0"/><stop stop-color="#fdf497" offset=".05"/><stop stop-color="#fd5949" offset=".45"/><stop stop-color="#d6249f" offset=".6"/><stop stop-color="#285AEB" offset=".9"/></radialGradient></defs><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    Instagram
+                </h2>
+                <div id="instagram-hashtags" class="flex flex-wrap gap-2 min-h-[150px]"></div>
+                 <button onclick="copyAll('instagram-hashtags')" class="mt-6 w-full bg-purple-100 text-purple-800 font-semibold px-4 py-2.5 rounded-lg hover:bg-purple-200 transition-all duration-300 transform hover:scale-105">Copy All</button>
+            </div>
+
+            <!-- Facebook Hashtags -->
+            <div id="facebook-hashtags-container" class="bg-white/70 backdrop-blur-sm p-6 rounded-2xl shadow-lg border border-gray-200">
+                <h2 class="text-2xl font-bold mb-5 flex items-center text-gray-800">
+                     <svg class="w-8 h-8 mr-3 text-blue-800" fill="currentColor" viewBox="0 0 24 24"><path d="M22,12c0-5.52-4.48-10-10-10S2,6.48,2,12c0,4.84,3.44,8.87,8,9.8V15H8v-3h2V9.5C10,7.57,11.57,6,13.5,6H16v3h-1.5 c-1,0-1.25,0.47-1.25,1.25V12h2.75l-0.37,3H13.25v6.8C18.56,20.87,22,16.84,22,12z"/></svg>
+                    Facebook
+                </h2>
+                <div id="facebook-hashtags" class="flex flex-wrap gap-2 min-h-[150px]"></div>
+                 <button onclick="copyAll('facebook-hashtags')" class="mt-6 w-full bg-blue-100 text-blue-800 font-semibold px-4 py-2.5 rounded-lg hover:bg-blue-200 transition-all duration-300 transform hover:scale-105">Copy All</button>
+            </div>
+        </section>
+        
+        <!-- SEO Content Section -->
+        <section class="max-w-4xl mx-auto mt-16 text-gray-700">
+            <h2 class="text-3xl font-bold text-center mb-6 text-gray-800">Why Use Our AI Hashtag Generator?</h2>
+            <div class="space-y-4 text-lg leading-relaxed">
+                  <script type="text/javascript">
+	atOptions = {
+		'key' : '4c7fd3833f0745d24a24f1df4905e246',
+		'format' : 'iframe',
+		'height' : 250,
+		'width' : 300,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/4c7fd3833f0745d24a24f1df4905e246/invoke.js"></script>
+                <p>Finding the right hashtags is crucial for increasing the visibility and engagement of your social media content. Our AI Hashtag Generator takes the guesswork out of the equation. By simply entering a keyword, you get access to curated lists of high-performing hashtags for YouTube, Instagram, and Facebook, tailored to your specific topic.</p>
+                <p>Our tool helps you reach a wider audience, improve your content's discoverability, and save valuable time. Stop manually searching for hashtags and start generating them intelligently with AI.</p>
+            </div>
+        </section>
+
+        <!-- Temporary message for clipboard -->
+        <div id="clipboard-message" class="fixed bottom-5 right-5 bg-gray-900 text-white px-5 py-3 rounded-lg shadow-lg opacity-0 transition-all duration-300 transform translate-y-4">
+            Copied to clipboard!
+        </div>
+    </main>
+    
+    <footer class="text-center py-6 text-gray-500">
+        <p>&copy; 2024 AI Hashtag Generator. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // --- DOM Element References ---
+        const keywordInput = document.getElementById('keyword-input');
+        const generateBtn = document.getElementById('generate-btn');
+        const btnText = document.getElementById('btn-text');
+        const loadingSpinner = document.getElementById('loading-spinner');
+        const resultsContainer = document.getElementById('results-section');
+        const errorMessage = document.getElementById('error-message');
+        const youtubeHashtagsDiv = document.getElementById('youtube-hashtags');
+        const instagramHashtagsDiv = document.getElementById('instagram-hashtags');
+        const facebookHashtagsDiv = document.getElementById('facebook-hashtags');
+
+        // --- Event Listeners ---
+        generateBtn.addEventListener('click', handleGeneration);
+        keywordInput.addEventListener('keyup', (event) => {
+            if (event.key === 'Enter') {
+                handleGeneration();
+            }
+        });
+
+        /**
+         * Main handler function for generating hashtags.
+         * It orchestrates the UI changes and the API call.
+         */
+        async function handleGeneration() {
+            const keyword = keywordInput.value.trim();
+            if (!keyword) {
+                showError('Please enter a keyword.');
+                return;
+            }
+
+            // --- UI Updates for Loading State ---
+            toggleLoading(true);
+            hideError();
+            resultsContainer.classList.add('hidden');
+
+            try {
+                // --- Construct the prompt for the AI model ---
+                const prompt = `Generate a list of relevant and popular hashtags for YouTube, Instagram, and Facebook based on the keyword: "${keyword}".
+                Please provide the output in a JSON format with three keys: "youtube", "instagram", and "facebook". Each key should have an array of 15-20 string hashtags.
+                Example format:
+                {
+                  "youtube": ["#hashtag1", "#hashtag2"],
+                  "instagram": ["#hashtag3", "#hashtag4"],
+                  "facebook": ["#hashtag5", "#hashtag6"]
+                }`;
+
+                // --- Call the Gemini API ---
+                const generatedText = await callGeminiAPI(prompt);
+                
+                // --- Process and Display Results ---
+                const hashtags = parseHashtags(generatedText);
+                if (hashtags) {
+                    displayHashtags(hashtags.youtube, youtubeHashtagsDiv);
+                    displayHashtags(hashtags.instagram, instagramHashtagsDiv);
+                    displayHashtags(hashtags.facebook, facebookHashtagsDiv);
+                    resultsContainer.classList.remove('hidden');
+                    // Add fade-in animation to the cards
+                    document.querySelectorAll('#results-section > div').forEach((el, index) => {
+                        el.classList.add('fade-in');
+                        el.style.animationDelay = `${index * 100}ms`;
+                    });
+                } else {
+                     showError("Couldn't parse the hashtags from the AI response. Please try again.");
+                }
+
+            } catch (error) {
+                console.error('Error generating hashtags:', error);
+                showError('An error occurred while generating hashtags. Please try again later.');
+            } finally {
+                // --- Revert UI from Loading State ---
+                toggleLoading(false);
+            }
+        }
+        
+        /**
+         * Calls the Gemini API with exponential backoff for retries.
+         * @param {string} prompt - The prompt to send to the model.
+         * @returns {Promise<string>} - The text response from the model.
+         */
+        async function callGeminiAPI(prompt) {
+             // IMPORTANT: Do not expose this key publicly. 
+             // It's best to handle API keys on a server or use environment variables.
+             const apiKey = "AIzaSyDkSRu4SJIjl6fmF_VHjZA7os26U5TnWDw";
+             const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+             
+             const payload = {
+                 contents: [{
+                     parts: [{ text: prompt }]
+                 }]
+             };
+
+             let response;
+             let attempts = 0;
+             const maxAttempts = 5;
+             let delay = 1000; // start with 1 second
+
+             while (attempts < maxAttempts) {
+                try {
+                    response = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (response.ok) {
+                        const result = await response.json();
+                        if (result.candidates && result.candidates[0] && result.candidates[0].content && result.candidates[0].content.parts[0]) {
+                            return result.candidates[0].content.parts[0].text;
+                        } else {
+                             throw new Error("Invalid response structure from API.");
+                        }
+                    } else if (response.status === 429 || response.status >= 500) {
+                        // Throttling or server error, so retry
+                        attempts++;
+                        if (attempts >= maxAttempts) {
+                            throw new Error(`API request failed after ${maxAttempts} attempts with status: ${response.status}`);
+                        }
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        delay *= 2; // Exponential backoff
+                    } else {
+                        // Other client-side error, don't retry
+                        throw new Error(`API request failed with status: ${response.status}`);
+                    }
+                } catch (error) {
+                    attempts++;
+                     if (attempts >= maxAttempts) {
+                        throw error;
+                     }
+                     await new Promise(resolve => setTimeout(resolve, delay));
+                     delay *= 2;
+                }
+             }
+             throw new Error("API request failed after all retry attempts.");
+        }
+
+
+        /**
+         * Parses the JSON string from the API response.
+         * @param {string} text - The raw text response from the API.
+         * @returns {object|null} - The parsed hashtag object or null if parsing fails.
+         */
+        function parseHashtags(text) {
+            try {
+                // The API might return the JSON inside a code block, so we need to extract it.
+                const jsonMatch = text.match(/```json\n([\s\S]*?)\n```/);
+                const jsonString = jsonMatch ? jsonMatch[1] : text;
+                return JSON.parse(jsonString);
+            } catch (error) {
+                console.error('Failed to parse JSON from API response:', error);
+                return null;
+            }
+        }
+
+        /**
+         * Displays the generated hashtags in the specified container.
+         * @param {string[]} hashtags - An array of hashtag strings.
+         * @param {HTMLElement} container - The DOM element to append the hashtags to.
+         */
+        function displayHashtags(hashtags, container) {
+            container.innerHTML = ''; // Clear previous results
+            if (!hashtags || hashtags.length === 0) {
+                container.innerHTML = '<p class="text-gray-500">No hashtags generated.</p>';
+                return;
+            }
+            hashtags.forEach(tag => {
+                const tagElement = document.createElement('div');
+                tagElement.className = 'hashtag bg-gray-100 text-gray-700 text-sm font-medium px-3 py-1.5 rounded-full cursor-pointer flex items-center gap-2 border border-gray-200';
+                tagElement.textContent = tag;
+                
+                // Create copy icon
+                const copyIcon = document.createElement('span');
+                copyIcon.className = 'copy-icon text-gray-500';
+                copyIcon.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M4 1.5H3a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1h1V1.5z"/><path d="M4.5 1.5a.5.5 0 0 1 .5-.5h6a.5.5 0 0 1 .5.5v1h-7v-1zM10 .5a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5v1h4v-1z"/></svg>`;
+                tagElement.appendChild(copyIcon);
+
+                tagElement.onclick = () => copyToClipboard(tag);
+                container.appendChild(tagElement);
+            });
+        }
+        
+        /**
+         * Copies a given text to the user's clipboard.
+         * @param {string} text - The text to be copied.
+         */
+        function copyToClipboard(text) {
+            const textArea = document.createElement('textarea');
+            textArea.value = text;
+            textArea.style.position = 'fixed'; // Prevent scrolling to bottom of page in MS Edge.
+            textArea.style.top = '0';
+            textArea.style.left = '0';
+            textArea.style.opacity = '0';
+            document.body.appendChild(textArea);
+            textArea.focus();
+            textArea.select();
+            try {
+                document.execCommand('copy');
+                showClipboardMessage();
+            } catch (err) {
+                console.error('Failed to copy text: ', err);
+            }
+            document.body.removeChild(textArea);
+        }
+
+        /**
+         * Copies all hashtags from a specific container.
+         * @param {string} containerId - The ID of the container element.
+         */
+        function copyAll(containerId) {
+            const container = document.getElementById(containerId);
+            const hashtags = Array.from(container.querySelectorAll('.hashtag')).map(el => el.firstChild.textContent.trim()).join(' ');
+            if (hashtags) {
+                copyToClipboard(hashtags);
+            }
+        }
+
+        /**
+         * Shows a temporary message indicating text has been copied.
+         */
+        function showClipboardMessage() {
+            const message = document.getElementById('clipboard-message');
+            message.classList.remove('opacity-0', 'translate-y-4');
+            setTimeout(() => {
+                message.classList.add('opacity-0', 'translate-y-4');
+            }, 2000);
+        }
+
+        /**
+         * Toggles the loading state of the generate button.
+         * @param {boolean} isLoading - Whether to show the loading state.
+         */
+        function toggleLoading(isLoading) {
+            generateBtn.disabled = isLoading;
+            if (isLoading) {
+                btnText.classList.add('hidden');
+                loadingSpinner.classList.remove('hidden');
+            } else {
+                btnText.classList.remove('hidden');
+                loadingSpinner.classList.add('hidden');
+            }
+        }
+
+        /**
+         * Displays an error message to the user.
+         * @param {string} msg - The error message to display.
+         */
+        function showError(msg) {
+            errorMessage.textContent = msg;
+            errorMessage.classList.remove('hidden');
+        }
+
+        /**
+         * Hides the error message.
+         */
+        function hideError() {
+            errorMessage.classList.add('hidden');
+        }
+    </script>
+</body>
+  <script async="async" data-cfasync="false" src="//pl27425551.profitableratecpm.com/91f99f915280ff6d89533c6f2716756a/invoke.js"></script>
+<div id="container-91f99f915280ff6d89533c6f2716756a"></div>
+</html>
